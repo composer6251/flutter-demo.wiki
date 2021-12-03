@@ -1,13 +1,14 @@
 
-Installation:
+## **1. Install Flutter SDK:**
 https://docs.flutter.dev/get-started/install
 
-M1 Setup Notes. Rosetta 2 is installed here.
+### Note: For M1 Chip Macbooks (ARM64 architecture) refer to following link for additional steps **M1 Setup Notes. Rosetta 2 is installed here.**
 https://github.com/flutter/flutter/wiki/Developing-with-Flutter-on-Apple-Silicon
 
-To get to bash_profile....open finder -> users/[user] and CMD-SHIFT-PERIOD (to show hidden files)
+## **2. Add environment variable to .bash_profile.**
+**Note: To get to bash_profile....open finder -> users/[user] and CMD-SHIFT-PERIOD (to show hidden files)**
+### Add the following line, substituting your path to bin:
+export PATH="$PATH:/[my-path-to-flutter-folder]/bin"
+**Example:**
+export PATH="$PATH:/$HOME/developer/flutter 2/bin"
 
-Add environment variable to .bash_profile. Add the following line, substituting your path to bin:
-export PATH="$PATH:/[my-path-to-flutter-folder]/bin
-Example:
-export PATH="$PATH:/$HOME/developer/flutter 2/bin
