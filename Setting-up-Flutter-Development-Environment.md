@@ -21,3 +21,7 @@ which flutter
 
 **And in bash_profile:
 echo $PATH
+
+# Install Android Studio
+https://developer.android.com/studio
+Be sure to add flutter and dart plugins. Android Studio -> Preferences -> Plugins -> Search for flutter and install, should be prompted to install Dart plugin as well. Then restart Android Studio.
