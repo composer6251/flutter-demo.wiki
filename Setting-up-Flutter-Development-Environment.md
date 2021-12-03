@@ -25,3 +25,6 @@ echo $PATH
 # Install Android Studio
 https://developer.android.com/studio
 Be sure to add flutter and dart plugins. Android Studio -> Preferences -> Plugins -> Search for flutter and install, should be prompted to install Dart plugin as well. Then restart Android Studio.
+
+## Add emulator to Android Studio.
+****M1 Troubleshooting https://stackoverflow.com/questions/64907154/android-studio-emulator-on-macos-with-arm-cpu-m1
