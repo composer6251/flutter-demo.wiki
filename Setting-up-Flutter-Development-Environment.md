@@ -12,9 +12,10 @@ export PATH="$PATH:/[my-path-to-flutter-folder]/bin"
 ****Example:
 export PATH="$PATH:/$HOME/developer/flutter 2/bin"
 
-## 3. Verify that the environment variable setup worked by checking flutter version/
+## 3. Verify that the environment variable setup worked by checking flutter version.
 ****In terminal, type:
 flutter --version
+****If version information is listed, the SDK was setup correctly.
 **If flutter is unknown command error is received, check your flutter path in the env variable by entering into terminal:
 which flutter
 
