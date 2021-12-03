@@ -1,5 +1,5 @@
-
-## **1. Install Flutter SDK:**
+# Installing/Setting Up Flutter SDK
+## **1. Download Flutter SDK:**
 https://docs.flutter.dev/get-started/install
 
 ### Note: For M1 Chip Macbooks (ARM64 architecture) refer to following link for additional steps **M1 Setup Notes. Rosetta 2 is installed here.**
