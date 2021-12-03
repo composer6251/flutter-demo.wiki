@@ -9,11 +9,11 @@ https://github.com/flutter/flutter/wiki/Developing-with-Flutter-on-Apple-Silicon
 **Note: To get to bash_profile....open finder -> users/[user] and CMD-SHIFT-PERIOD (to show hidden files)**
 ### Add the following line, substituting your path to bin:
 export PATH="$PATH:/[my-path-to-flutter-folder]/bin"
-**Example:**
+****Example:
 export PATH="$PATH:/$HOME/developer/flutter 2/bin"
 
 ## 3. Verify that the environment variable setup worked by checking flutter version/
-**In terminal, type:
+****In terminal, type:
 flutter --version
 **If flutter is unknown command error is received, check your flutter path in the env variable by entering into terminal:
 which flutter
