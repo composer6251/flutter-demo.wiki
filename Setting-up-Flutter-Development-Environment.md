@@ -31,3 +31,13 @@ Be sure to add flutter and dart plugins. Android Studio -> Preferences -> Plugin
 
 ## Install the android sdk command line tools:
 In Android Studio go to Preferences->Appearance and Behavior->System Settings->Android SDK and check the box for android sdk build tools and click apply.
+
+Restart the terminal to pick up the changes. 
+
+##Accept the Android Licenses
+Run `flutter doctor --android-licenses`
+Accept the licenses
+
+##Check to see if you have everything installed
+Run `flutter doctor -v` 
+Flutter will diagnose if you have the required dependencies for developing for each platform, and it will give commands to run to add missing dependencies.
