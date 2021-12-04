@@ -42,3 +42,26 @@ Accept the licenses
 ##Check to see if you have everything installed
 Run `flutter doctor -v` 
 Flutter will diagnose if you have the required dependencies for developing for each platform, and it will give commands to run to add missing dependencies.
+
+
+# Set up for IOS/MacOS development
+
+## Install Homebrew
+
+Run `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"` (without backticks)
+
+## After that finishes, add to the environment variables
+
+Run `echo 'eval "$(/opt/homebrew/bin/brew shellenv)"' >> /Users/david/.bash_profile`
+And then 
+Run `eval "$(/opt/homebrew/bin/brew shellenv)"`
+
+Run `brew doctor` (making sure that it is configured correctly)
+
+Install Cocoapods
+
+Run `brew install cocoapods`
+
+Verify all platforms are ready for development
+
+Run `flutter doctor -v` and check the output
