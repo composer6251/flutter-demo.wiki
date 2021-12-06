@@ -35,11 +35,11 @@ In Android Studio go to Preferences->Appearance and Behavior->System Settings->A
 
 Restart the terminal to pick up the changes. 
 
-## ## Accept the Android Licenses
+## Accept the Android Licenses
 Run `flutter doctor --android-licenses`
 Accept the licenses
 
-##Check to see if you have everything installed
+## Check to see if you have everything installed
 Run `flutter doctor -v` 
 Flutter will diagnose if you have the required dependencies for developing for each platform, and it will give commands to run to add missing dependencies.
 
