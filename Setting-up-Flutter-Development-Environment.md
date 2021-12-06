@@ -23,8 +23,13 @@ which flutter
 echo $PATH
 
 # Install Android Studio
-https://developer.android.com/studio
-Be sure to add flutter and dart plugins. Android Studio -> Preferences -> Plugins -> Search for flutter and install, should be prompted to install Dart plugin as well. Then restart Android Studio.
+
+https://developer.android.com/studio. 
+If you have an M1 machine, use the Download Options link and then download the MAC_ARM.ZIP file.
+
+## Add flutter and dart plugins. 
+
+Android Studio -> Preferences -> Plugins -> Search for flutter and install, should be prompted to install Dart plugin as well. Then restart Android Studio.
 
 ## Set Android Studio SDK
 
