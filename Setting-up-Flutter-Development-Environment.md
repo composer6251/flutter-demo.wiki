@@ -84,7 +84,7 @@ Run `flutter doctor -v` and check the output
 
 ## When launching the emulator in Android Studio
 
-**1. The emulator process for AVD <device name> has terminated. **
+**1. The emulator process for AVD <device name> has terminated**
 Solution: 
 * Go to SDK Manager (icon in top right next to search icon). 
 * Click on SDK tools in the dialog box, uncheck Android Emulator and apply. 
