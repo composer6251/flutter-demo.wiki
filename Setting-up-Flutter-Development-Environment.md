@@ -93,5 +93,6 @@ Solution:
 * Restart Android Studio and try the emulator again. 
 
 **2. AVD Manager: Unable to locate ADB**
+
 Solution: 
 * Set up the Project Android SDK as explained earlier. 
