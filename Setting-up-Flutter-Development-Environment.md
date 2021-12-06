@@ -71,3 +71,16 @@ Run `brew install cocoapods`
 Verify all platforms are ready for development
 
 Run `flutter doctor -v` and check the output
+
+
+
+
+# Troubleshooting error messages
+
+## When launching the emulator in Android Studio
+
+1. The emulator process for AVD <device name> has terminated. 
+Solution:
+
+2. AVD Manager: Unable to locate ADB
+Solution: Set up the Project Android SDK as explained earlier. 
