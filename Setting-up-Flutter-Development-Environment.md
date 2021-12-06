@@ -35,7 +35,7 @@ In Android Studio go to Preferences->Appearance and Behavior->System Settings->A
 
 Restart the terminal to pick up the changes. 
 
-##Accept the Android Licenses
+## ## Accept the Android Licenses
 Run `flutter doctor --android-licenses`
 Accept the licenses
 
