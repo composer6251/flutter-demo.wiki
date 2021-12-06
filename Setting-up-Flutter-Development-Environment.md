@@ -26,6 +26,12 @@ echo $PATH
 https://developer.android.com/studio
 Be sure to add flutter and dart plugins. Android Studio -> Preferences -> Plugins -> Search for flutter and install, should be prompted to install Dart plugin as well. Then restart Android Studio.
 
+## Set Android Studio SDK
+
+File -> Project Structure -> Project Settings (left pane) -> Project (left pane) then select which SDK you want to use under Project SDK.
+
+Apply and restart Android Studio.
+
 ## Add emulator to Android Studio.
 ****M1 Troubleshooting https://stackoverflow.com/questions/64907154/android-studio-emulator-on-macos-with-arm-cpu-m1
 Make sure the image used for the emulator is ARM image if you have an M1 chip. When you get to the 'Select an Image' page, the ARM images are under 'other images' menu.
