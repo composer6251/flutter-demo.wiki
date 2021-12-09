@@ -96,3 +96,9 @@ Solution:
 
 Solution: 
 * Set up the Project Android SDK as explained earlier. 
+
+Problem with SDK, flutter or Dart. 
+
+Go to Android Studio Menu (next to Apple Icon) -> Preferences -> Languages and frameworks. 
+Flutter SDK path: /Users/<user>/Development/flutter
+Dart SDK path: /Users/<user>/Development/flutter/bin/cache/dart-sdk
